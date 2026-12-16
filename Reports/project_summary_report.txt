@@ -1,0 +1,56 @@
+
+HOSPITAL STAY PREDICTION - PROJECT SUMMARY
+
+1. PROJECT OBJECTIVE
+Predict the expected hospital stay category using patient,
+hospital and admission information.
+
+2. DATASET
+Total records: 318438
+Input features: 15
+Categorical features: 12
+Numerical features: 3
+Target classes: 11
+
+3. DATA PREPROCESSING
+- Handled missing values using mode imputation.
+- Corrected incorrect date formatting.
+- Removed case_id and patientid from model inputs.
+- Applied OneHotEncoder to categorical variables.
+- Applied StandardScaler to numerical variables.
+- Used patient-grouped train-test splitting.
+
+4. MACHINE LEARNING MODELS
+- Logistic Regression
+- Decision Tree
+- Random Forest
+- XGBoost
+- LightGBM
+
+5. BEST MODEL: XGBOOST
+Accuracy: 42.08%
+Macro Precision: 34.07%
+Macro Recall: 24.64%
+Macro F1 Score: 25.38%
+Ordinal MAE: 1.0673 categories
+
+6. IMPORTANT FEATURES
+- Visitors_with_Patient
+- Ward_Type
+- Hospital_code
+- City_Code_Hospital
+- Ward_Facility_Code
+
+7. CONCLUSION
+XGBoost achieved the highest accuracy and macro F1 among
+the five tested models. However, performance on minority
+stay categories remains limited.
+
+The dataset provides grouped stay intervals rather than
+exact hospital stay days. Therefore, the model predicts
+stay categories and does not claim exact day-level prediction.
+
+8. PRODUCTION RECOMMENDATION
+XGBoost is the best candidate among the tested models.
+Further validation, class-wise performance improvement,
+monitoring and clinical review are required before deployment.

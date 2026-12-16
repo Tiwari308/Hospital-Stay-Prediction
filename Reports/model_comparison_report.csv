@@ -1,0 +1,6 @@
+Model,Accuracy,Macro Precision,Macro Recall,Macro F1,Training Time (sec)
+XGBoost,0.42082,0.34073,0.24643,0.25384,17.12
+LightGBM,0.30109,0.25838,0.31235,0.24556,18.49
+Random Forest,0.29418,0.24713,0.30388,0.23251,16.18
+Logistic Regression,0.26015,0.22116,0.26883,0.20712,5.69
+Decision Tree,0.22871,0.20645,0.25836,0.18697,5.33

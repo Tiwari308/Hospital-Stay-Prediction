@@ -1,0 +1,8 @@
+Challenge,Solution
+Missing Values,Filled missing Bed_Grade and City_Code_Patient values using mode imputation.
+Incorrect Date Formatting,Corrected Nov-20 to 11-20 in Age and Stay columns.
+Class Imbalance,Used class weighting and macro evaluation metrics.
+Repeated Patient Records,Used GroupShuffleSplit to prevent the same patient appearing in training and testing.
+High Number of Categorical Features,Applied OneHotEncoder to categorical features.
+Weak Performance on Minority Classes,Compared multiple machine learning algorithms and examined class-wise performance.
+Grouped Target Variable,Used ordered stay categories and ordinal MAE instead of claiming exact day-level predictions.

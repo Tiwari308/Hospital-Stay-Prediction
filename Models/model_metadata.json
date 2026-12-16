@@ -1,0 +1,54 @@
+{
+    "project": "Hospital Stay Prediction",
+    "best_model": "XGBoost",
+    "accuracy": 0.420817,
+    "macro_precision": 0.340733,
+    "macro_recall": 0.246426,
+    "macro_f1": 0.25384,
+    "ordinal_mae": 1.0673,
+    "target_classes": [
+        "0-10",
+        "11-20",
+        "21-30",
+        "31-40",
+        "41-50",
+        "51-60",
+        "61-70",
+        "71-80",
+        "81-90",
+        "91-100",
+        "More than 100 Days"
+    ],
+    "target_mapping": {
+        "0-10": 0,
+        "11-20": 1,
+        "21-30": 2,
+        "31-40": 3,
+        "41-50": 4,
+        "51-60": 5,
+        "61-70": 6,
+        "71-80": 7,
+        "81-90": 8,
+        "91-100": 9,
+        "More than 100 Days": 10
+    },
+    "categorical_features": [
+        "Hospital_code",
+        "Hospital_type_code",
+        "City_Code_Hospital",
+        "Hospital_region_code",
+        "Department",
+        "Ward_Type",
+        "Ward_Facility_Code",
+        "Bed_Grade",
+        "City_Code_Patient",
+        "Type_of_Admission",
+        "Severity_of_Illness",
+        "Age"
+    ],
+    "numerical_features": [
+        "Available_Extra_Rooms_in_Hospital",
+        "Visitors_with_Patient",
+        "Admission_Deposit"
+    ]
+}
